@@ -27,6 +27,17 @@
 3. **Open Sample Counts:** Exact sample sizes, freshness windows, and methodology rules appear alongside every chart and table.
 4. **Zero Ad Trackers:** `emp.gg` runs zero programmatic display or video ad networks and zero third-party advertising trackers.
 
+## Official Profiles
+
+- **GitHub Organization (Verified):** [github.com/emp-gg](https://github.com/emp-gg)
+- **GitHub Account:** [github.com/empdotgg](https://github.com/empdotgg)
+- **Website:** [emp.gg](https://emp.gg)
+- **X:** [x.com/empdotgg](https://x.com/empdotgg)
+- **YouTube:** [youtube.com/@empdotgg](https://youtube.com/@empdotgg)
+- **Twitch:** [twitch.tv/empdotgg](https://twitch.tv/empdotgg)
+- **Instagram:** [instagram.com/empdotgg](https://instagram.com/empdotgg)
+- **TikTok:** [tiktok.com/@empdotgg](https://tiktok.com/@empdotgg)
+
 ## Operator Identity & Disambiguation
 
 `emp.gg` is operated by **Raw Input Labs LLC**, a Texas limited liability company (Texas Secretary of State File Number `6000091652`), headquartered in Austin, Texas, United States. Although `emp.gg` uses the `.gg` top-level domain for gaming culture, it is a US-operated software utility and is unrelated to UK or European gaming organizations, retail brands, or crypto projects using similar names.
